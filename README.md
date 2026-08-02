@@ -1,34 +1,50 @@
-# KoSAIM2022-chest-x-ray-classification
-[KoSAIM 2022 Summer School] Hands-On-CNN: Chest X-ray Classification
+# Hands-On Chest X-ray Classification
 
-[Colab Link](https://colab.research.google.com/drive/1KjMR0sGlR5S0yAYNgF4g8G5J-IWBC2aW?usp=sharing)
+A practical, notebook-based introduction to building and evaluating a convolutional neural network (CNN) for binary chest X-ray classification with PyTorch.
 
-[Slides](https://docs.google.com/presentation/d/1j2YHD0k7uJAgznQqJAxSvTqPmnoAZNGjMs5hF2gTKlg/edit?usp=sharing)
+> This repository is intended for education and research. It is not a clinical diagnostic tool.
 
-[Google Drive Dataset](https://drive.google.com/file/d/153i3zC_zD7YULZitd_dcDYSvfb7lz_Fa/view?usp=sharing)
+## Overview
 
-## objective
-Given a chest X-ray image, you need to predict positive diagnosis (pneumonia) labels. Construct the binary image classifier for prediction, and you could consider any kind of image encoder.
+The tutorial uses pediatric chest X-rays to distinguish pneumonia from normal studies. It walks through the core decisions involved in an image-classification experiment:
 
-## dataset
-Ped-Pneumonia  
-[https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia)  
-[http://www.cell.com/cell/fulltext/S0092-8674(18)30154-5](http://www.cell.com/cell/fulltext/S0092-8674(18)30154-5)
+- loading and inspecting images and labels;
+- preprocessing, resizing, and normalizing images;
+- handling class imbalance;
+- training a CNN-based classifier; and
+- evaluating predictions with AUROC and AUPRC.
 
-The normal chest X-ray (left panel) depicts clear lungs without any areas of abnormal opacification in the image. Bacterial pneumonia (middle) typically exhibits a focal lobar consolidation, in this case in the right upper lobe (white arrows), whereas viral pneumonia (right) manifests with a more diffuse ‘‘interstitial’’ pattern in both lungs.
+## Get started
 
-## images & labels
-Feel free to pre-process the images as you see fit (the minimum resolution is 224x224).
+- [Open the notebook in GitHub](./20220813_kosaim_hands_on_cnn_chest_xray_classification.ipynb)
+- [Open the notebook in Google Colab](https://colab.research.google.com/github/baeseongsu/hands-on-chest-x-ray-classification/blob/main/20220813_kosaim_hands_on_cnn_chest_xray_classification.ipynb)
 
-## things to consider
-- Image resolution
-- Pixel value normalization
-- Class imbalance
+## Dataset
 
-## data split
+The tutorial uses the **Pediatric Chest X-Ray Images (Pneumonia)** dataset:
 
+- [Dataset on Kaggle](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia)
+- [Original study in Cell](https://www.cell.com/cell/fulltext/S0092-8674(18)30154-5)
 
-## modeling & evaluation
-- Use whatever model you prefer.
-    - Recommended: any CNN-based model (e.g., VGGNet, ResNet)
-- Use both [AUROC](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.roc_auc_score.html) and [AUPRC](https://scikit-learn.org/stable/modules/generated/sklearn.metrics.average_precision_score.html) as the evaluation metric.
+The dataset is not distributed in this repository. Download it from the source above and follow the notebook instructions.
+
+## Evaluation
+
+The notebook covers common classification metrics, including:
+
+- area under the receiver operating characteristic curve (AUROC);
+- area under the precision-recall curve (AUPRC);
+- accuracy, precision, recall, and F1 score; and
+- confusion-matrix analysis.
+
+## KoSAIM 2022 Summer School edition
+
+This tutorial was originally prepared for **KoSAIM 2022 Summer School: Hands-On CNN — Chest X-ray Classification**.
+
+- [Browse the original KoSAIM 2022 repository snapshot](https://github.com/baeseongsu/hands-on-chest-x-ray-classification/tree/kosaim-2022-summer-school)
+- [View the original slides](https://docs.google.com/presentation/d/1j2YHD0k7uJAgznQqJAxSvTqPmnoAZNGjMs5hF2gTKlg/edit?usp=sharing)
+- [Access the original course dataset package](https://drive.google.com/file/d/153i3zC_zD7YULZitd_dcDYSvfb7lz_Fa/view?usp=sharing)
+
+## License
+
+See [LICENSE](./LICENSE).
