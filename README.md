@@ -57,6 +57,10 @@ This tutorial was originally prepared for **KoSAIM 2022 Summer School: Hands-On 
 - [View the original slides](https://docs.google.com/presentation/d/1j2YHD0k7uJAgznQqJAxSvTqPmnoAZNGjMs5hF2gTKlg/edit?usp=sharing)
 - [Access the original course dataset package](https://drive.google.com/file/d/153i3zC_zD7YULZitd_dcDYSvfb7lz_Fa/view?usp=sharing)
 
+## Contributors
+
+- Seongsu Bae (seongsu@kaist.ac.kr)
+
 ## License
 
 See [LICENSE](./LICENSE).
