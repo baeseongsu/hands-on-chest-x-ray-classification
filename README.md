@@ -16,8 +16,20 @@ The tutorial uses pediatric chest X-rays to distinguish pneumonia from normal st
 
 ## Get started
 
-- [Open the notebook in GitHub](./20220813_kosaim_hands_on_cnn_chest_xray_classification.ipynb)
-- [Open the notebook in Google Colab](https://colab.research.google.com/github/baeseongsu/hands-on-chest-x-ray-classification/blob/main/20220813_kosaim_hands_on_cnn_chest_xray_classification.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/baeseongsu/hands-on-chest-x-ray-classification/blob/main/20220813_kosaim_hands_on_cnn_chest_xray_classification.ipynb)
+
+- [View the notebook on GitHub](./20220813_kosaim_hands_on_cnn_chest_xray_classification.ipynb)
+
+## Editing from Colab
+
+Colab opens the notebook from `main`. To contribute an edited version:
+
+1. Open the notebook with the Colab badge above and authorize GitHub if prompted.
+2. In Colab, choose **File → Save a copy in GitHub**.
+3. Select `baeseongsu/hands-on-chest-x-ray-classification`, choose the `colab` branch, and keep the notebook path as `20220813_kosaim_hands_on_cnn_chest_xray_classification.ipynb`.
+4. Enter a descriptive commit message, save the copy, and open a pull request from `colab` to `main` on GitHub.
+
+Saving from Colab creates a Git commit; it is not continuous or automatic synchronization.
 
 ## Dataset
 
